@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Mis XV Años</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= PORTADA ================= -->
+
+<section class="hero" id="hero">
+
+  <div class="hero-content">
+
+    <h1>Mis XV Años ✨</h1>
+
+    <p class="sub">Una noche mágica te espera</p>
+
+    <!-- Música -->
+    <div class="music-box">
+      <p>🎵 Música</p>
+      <audio controls loop>
+        <source src="musica.mp3" type="audio/mp3">
+      </audio>
+    </div>
+
+    <!-- Botón -->
+    <button onclick="enterInvitation()" class="enter-btn">
+      Entrar a la Invitación
+    </button>
+
+  </div>
+
+</section>
+
+<!-- ================= INVITACIÓN ================= -->
+
+<section class="invitation" id="invitation">
+
+  <div class="card">
+
+    <h2>📅 Fecha del Evento</h2>
+    <p class="date">15 de Marzo 2026 - 7:00 PM</p>
+
+    <h3>Falta solo:</h3>
+
+    <!-- Aquí pegas tu reloj externo -->
+    <div class="countdown-box">
+      <!-- EJEMPLO -->
+      <iframe src=https://www.tickcounter.com/countdown/9446098/></iframe>
+      <p>Aquí irá tu reloj en cuenta regresiva</p>
+    </div>
+
+    <h3>📍 Lugar del Evento</h3>
+
+    <!-- Aquí pegas tu Google Maps -->
+    <div class="map-box">
+      <!-- EJEMPLO -->
+      <iframe src=https://maps.app.goo.gl/8X4eE5VSh4Da1rkY9></iframe>
+      <p>Aquí irá el mapa de Google Maps</p>
+    </div>
+
+  </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
+
